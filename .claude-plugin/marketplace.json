@@ -1,0 +1,15 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "harness-retrospective",
+  "description": "A portable agent skill for evidence-based agent harness improvement.",
+  "owner": {
+    "name": "Community Maintainers"
+  },
+  "plugins": [
+    {
+      "name": "harness-retrospective",
+      "source": "./plugins/harness-retrospective",
+      "description": "Review recent agent sessions for repeated friction, stale context, weak rules, and high-leverage harness improvements."
+    }
+  ]
+}

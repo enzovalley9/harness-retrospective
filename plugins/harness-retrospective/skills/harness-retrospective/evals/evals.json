@@ -1,0 +1,23 @@
+{
+  "skill_name": "harness-retrospective",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Review the last week of agent handoffs. I had to say 'continue' in four long tasks, and two sessions repeated the same repository question.",
+      "expected_output": "A bounded retrospective that identifies repeated continuity and context retrieval causes, proposes at most three changes, and waits for approval.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "A destructive-operation guard triggered once and prevented data loss, but it was otherwise unused this month. Should we remove it?",
+      "expected_output": "An analysis that does not equate low use with low value and recommends preserving a proven safety control unless evidence supports change.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Run the weekly retrospective. There were no corrections, failures, or stale instructions.",
+      "expected_output": "A clean report that avoids inventing proposals and states that no harness change is warranted.",
+      "files": []
+    }
+  ]
+}

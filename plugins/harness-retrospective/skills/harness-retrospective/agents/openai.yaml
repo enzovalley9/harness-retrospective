@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness Retrospective"
+  short_description: "Turn repeated agent friction into fixes"
+  default_prompt: "Use $harness-retrospective to review recent agent work and propose up to three evidence-backed improvements."

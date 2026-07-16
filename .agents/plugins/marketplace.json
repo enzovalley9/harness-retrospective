@@ -1,0 +1,20 @@
+{
+  "name": "harness-retrospective",
+  "interface": {
+    "displayName": "Harness Retrospective"
+  },
+  "plugins": [
+    {
+      "name": "harness-retrospective",
+      "source": {
+        "source": "local",
+        "path": "./plugins/harness-retrospective"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

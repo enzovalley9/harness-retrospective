@@ -1,0 +1,8 @@
+{
+  "name": "harness-retrospective",
+  "description": "Review recent agent sessions for repeated friction, stale context, weak rules, and high-leverage harness improvements.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Community Maintainers"
+  }
+}
